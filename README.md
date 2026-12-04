@@ -20,28 +20,23 @@ RxClass — non-oncology ATC classes (excludes L01/L02)
             │   2,826 ingredients
             ▼
 RxNorm Prescribable Content — currently marketed filter
-            │
-            ▼
-Non-oncological, currently marketed drug catalog
-            │   1,626 ingredients
-            │
+            │                 1,626 ingredients
      ┌──────┴──────┐
      ▼             ▼
   PubMed       ClinicalTrials.gov
      │             │
      └──────┬──────┘
             ▼
-articles_raw.csv — 460 combined records, not deduplicated
+articles_raw.csv — 460  records
             │
             ▼
 classify_metadata_exclusions() — 32 excluded
             │
             ▼
-para_rayyan.ris — 428 records ← output of this repository
-            │
-            ▼
-   (outside this repo) Rayyan: dedup on import,
-   blind screening by 2 reviewers, Cohen's kappa
+para_rayyan.ris — 428 records 
+
+            
+
 ```
 
 ---
