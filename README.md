@@ -48,15 +48,11 @@ para_rayyan.ris — 428 records ← output of this repository
 
 ## Scripts (`R/`)
 
-1. **`01_catalogo_farmacos.R`** — non-oncological, currently marketed drug
-   catalog (RxClass + RxNorm). 2,826 → 1,626 ingredients.
-2. **`02_fetch_pubmed.R`** / **`02_fetch_clinicaltrials.R`** — search both
-   sources with the same criteria: population AND drug AND treatment.
+1. **`01_catalogo_farmacos.R`** — non-oncological (2,826 drugs), currently marketed drug
+   catalog (RxClass + RxNorm) (1,626 drugs)
+2. **`02_fetch_pubmed.R`** / **`02_fetch_clinicaltrials.R`** — search 
    243 + 217 = 460 records.
-3. **`03_export_rayyan.R`** — structural exclusions (trials with no
-   possible data, reviews) and export to `para_rayyan.ris`. 460 → 428.
-
-`utils_http.R`, `utils_io.R`, `utils_logging.R` — shared utilities.
+3. **`03_export_rayyan.R`** — structural exclusions (428 records)
 
 ---
 
