@@ -43,12 +43,9 @@ para_rayyan.ris — 428 records
 
 ## Scripts (`R/`)
 
-1. **`01_catalogo_farmacos.R`** — non-oncological (2,826 drugs), currently marketed drug
-   catalog (RxClass + RxNorm) (1,626 drugs)
+1. **`01_catalogo_farmacos.R`** — non-oncological drugs
 2. **`02_fetch_pubmed.R`** / **`02_fetch_clinicaltrials.R`** — search 
-   243 + 217 = 460 records.
-3. **`03_export_rayyan.R`** — structural exclusions (428 records)
-
+3. **`03_export_rayyan.R`** — structural exclusions
 ---
 
 ## Running it
